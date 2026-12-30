@@ -1,0 +1,12 @@
+/build*/
+/cmake-build-*/
+/runs/
+.cache/
+.idea/
+.DS_Store
+compile_commands.json
+*.jar
+/data/eclipse/
+/data/local/
+/research/private/
+/.env
