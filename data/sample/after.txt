@@ -1,0 +1,5 @@
+log("start");
+int total = 0;
+total += item.price;
+send(total);
+return total;

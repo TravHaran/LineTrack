@@ -1,0 +1,4 @@
+int total = price;
+log("start");
+send(total);
+return total;
